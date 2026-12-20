@@ -1,16 +1,21 @@
-## Hi there 👋
+# ✦ NAOHIRO
+### kryvnc-byte / DIGITAL PLAYGROUND
 
-<!--
-**kryvnc-byte/kryvnc-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✦ EXPLORE / CREATE / REPEAT ✦
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ◈ SIGNAL BOARD
+Decorative meters — not live statistics
+
+| SIGNAL | METER |
+| :--- | :--- |
+| IDEAS | 🟪🟪🟪🟪🟪🟪🟪🟪⬛⬛ |
+| EXPLORATION | 🟦🟦🟦🟦🟦🟦🟦⬛⬛⬛ |
+| CREATIVITY | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬛ |
+
+### ⌁ NEXT UP
+A space for ideas, experiments and whatever comes next.
+
+---
+KEEP CREATING  •  STAY CURIOUS
